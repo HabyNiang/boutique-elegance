@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Boutique Élégance : vêtements et accessoires féminins raffinés.">
+    <title>Boutique Élégance | Mode féminine</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+    <a href="#" class="logo">ÉLÉGANCE<span>.</span></a>
+
+    <nav class="navigation" id="navigation">
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#collections">Collections</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+        <button class="cart-button" id="cartButton">
+            Panier <span id="cartCount">0</span>
+        </button>
+        <button class="menu-button" id="menuButton" aria-label="Ouvrir le menu">☰</button>
+    </div>
+</header>
+
+<main>
+
+    <section class="hero" id="accueil">
+        <div class="hero-content">
+            <p class="eyebrow">COLLECTION EXCLUSIVE 2026</p>
+            <h1>L'élégance est un art.</h1>
+            <p>Découvrez une sélection de vêtements et accessoires
+               conçus pour révéler votre élégance.</p>
+            <a href="#collections" class="primary-button">
+                Découvrir la collection
+            </a>
+        </div>
+    </section>
+
+    <section class="about section" id="apropos">
+        <p class="eyebrow">NOTRE UNIVERS</p>
+        <h2>Le raffinement à votre portée</h2>
+        <p>
+            Chez Élégance, nous croyons que chaque femme mérite
+            de se sentir belle, confiante et unique.
+            Découvrez notre univers de mode et de raffinement.
+        </p>
+    </section>
+
+    <section class="collections section" id="collections">
+        <div class="section-heading">
+            <p class="eyebrow">NOTRE SÉLECTION</p>
+            <h2>Nos collections</h2>
+            <p>Des pièces choisies avec soin pour vous.</p>
+        </div>
+
+        <div class="products">
+
+            <article class="product">
+                <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=700"
+                     alt="Robe élégante">
+                <div class="product-info">
+                    <h3>Robe élégante</h3>
+                    <p class="price">15 000 FCFA</p>
+                    <button class="add-button"
+                        data-name="Robe élégante"
+                        data-price="15000">
+                        Ajouter au panier
+                    </button>
+                </div>
+            </article>
+
+            <article class="product">
+                <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=700"
+                     alt="Sac chic">
+                <div class="product-info">
+                    <h3>Sac chic</h3>
+                    <p class="price">12 000 FCFA</p>
+                    <button class="add-button"
+                        data-name="Sac chic"
+                        data-price="12000">
+                        Ajouter au panier
+                    </button>
+                </div>
+            </article>
+
+            <article class="product">
+                <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=700"
+                     alt="Escarpins">
+                <div class="product-info">
+                    <h3>Escarpins dorés</h3>
+                    <p class="price">18 000 FCFA</p>
+                    <button class="add-button"
+                        data-name="Escarpins dorés"
+                        data-price="18000">
+                        Ajouter au panier
+                    </button>
+                </div>
+            </article>
+
+            <article class="product">
+                <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=700"
+                     alt="Veste tendance">
+                <div class="product-info">
+                    <h3>Veste tendance</h3>
+                    <p class="price">20 000 FCFA</p>
+                    <button class="add-button"
+                        data-name="Veste tendance"
+                        data-price="20000">
+                        Ajouter au panier
+                    </button>
+                </div>
+            </article>
+
+            <article class="product">
+                <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=700"
+                     alt="Pantalon chic">
+                <div class="product-info">
+                    <h3>Pantalon chic</h3>
+                    <p class="price">14 000 FCFA</p>
+                    <button class="add-button"
+                        data-name="Pantalon chic"
+                        data-price="14000">
+                        Ajouter au panier
+                    </button>
+                </div>
+            </article>
+
+            <article class="product">
+                <img src="https://images.unsplash.com/photo-1614179689702-355944cd0918?w=700"
+                     alt="Accessoire mode">
+                <div class="product-info">
+                    <h3>Accessoire mode</h3>
+                    <p class="price">8 000 FCFA</p>
+                    <button class="add-button"
+                        data-name="Accessoire mode"
+                        data-price="8000">
+                        Ajouter au panier
+                    </button>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="promo">
+        <p class="eyebrow">BOUTIQUE ÉLÉGANCE</p>
+        <h2>Révélez votre style.</h2>
+        <a href="#collections" class="primary-button">Voir les nouveautés</a>
+    </section>
+
+    <section class="contact section" id="contact">
+        <p class="eyebrow">RESTONS EN CONTACT</p>
+        <h2>Une question ?</h2>
+        <p>Contactez-nous pour vos commandes et renseignements.</p>
+        <a href="https://wa.me/+221777455541" class="primary-button" target="_blank" rel="noopener">
+            Nous contacter sur WhatsApp
+        </a>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <a href="#" class="logo">ÉLÉGANCE<span>.</span></a>
+    <p>Le raffinement à votre portée.</p>
+    <p class="copyright">© 2026 Boutique Élégance. Tous droits réservés.</p>
+</footer>
+
+<aside class="cart-panel" id="cartPanel" aria-label="Mon panier" aria-hidden="true">
+    <div class="cart-header">
+        <h2>Mon panier</h2>
+        <button id="closeCart" aria-label="Fermer le panier">✕</button>
+    </div>
+
+    <div id="cartItems" class="cart-items">
+        Votre panier est vide.
+    </div>
+
+    <div class="cart-footer">
+        <p>Total : <strong id="cartTotal">0 FCFA</strong></p>
+        <button id="checkoutButton" class="primary-button">
+            Commander sur WhatsApp
+        </button>
+    </div>
+</aside>
+
+<div class="overlay" id="overlay"></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
